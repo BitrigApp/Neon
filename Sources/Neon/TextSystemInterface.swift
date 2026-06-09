@@ -25,7 +25,7 @@ public extension TextSystemInterface {
     }
 
     func applyStyles(to tokens: [Token]) {
-        for token in tokens {
+        for token in tokens where token.range.length > 0 {
             applyStyle(to: token)
         }
     }
